@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Recorded dataset (images + commands)
+data/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

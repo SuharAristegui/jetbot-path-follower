@@ -1,0 +1,18 @@
+{
+  "all": [
+    "forward",
+    "left",
+    "right",
+    "stop",
+    "backward"
+  ],
+  "classes": [
+    "forward",
+    "left",
+    "right"
+  ],
+  "k": 4,
+  "img_w": 128,
+  "img_h": 72,
+  "preprocess": "cv2 BGR, resize INTER_AREA, divide by 255"
+}
